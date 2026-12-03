@@ -1,0 +1,647 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<title>TERRA ROAST - обжарочная спешелти-кофе в Москве</title>
+<meta name="description" content="Микролоты из Эфиопии, Кении и Колумбии. Обжариваем по 12 кг, показываем профиль обжарки и ставим на пачку дату. Доставка по России 1-4 дня.">
+<link rel="canonical" href="https://moskalevru-bit.github.io/terra-roast/">
+<meta property="og:url" content="https://moskalevru-bit.github.io/terra-roast/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TERRA ROAST - обжарка, которую можно проверить">
+<meta property="og:description" content="Малые партии спешелти-кофе. Дата обжарки на пачке, профиль - на сайте.">
+<meta property="og:image" content="https://moskalevru-bit.github.io/terra-roast/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#F3EDE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16130F" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/literata-cyrillic-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/golos-text-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+
+<div class="demo-bar" id="demoBar">
+  Демонстрационный проект: бренд, цены и контакты вымышлены
+  <button class="demo-bar__close" id="demoClose" type="button" aria-label="Скрыть сообщение">✕</button>
+</div>
+
+<header class="site-header">
+  <div class="container header__inner">
+    <a class="logo" href="./" aria-label="TERRA ROAST, на главную">
+      <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4">
+        <ellipse cx="12" cy="12" rx="8.5" ry="5.6" transform="rotate(-32 12 12)"/>
+        <path d="M7.2 16.2c2.6-1.4 6.6-5.2 8.4-8.8" stroke-linecap="round"/>
+        <path d="M9.6 13.9c1.4-.3 2.8-1 4-2.1" stroke-linecap="round" opacity=".6"/>
+      </svg>
+      <span class="logo__text">TERRA <span>ROAST</span></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="#lots">Лоты</a>
+      <a href="#process">Обжарка</a>
+      <a href="#origin">Происхождение</a>
+      <a href="#place">Попробовать</a>
+    </nav>
+
+    <div class="header__actions">
+      <button class="cart-btn" id="cartToggle" type="button" aria-haspopup="dialog" aria-controls="cartDrawer" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 6h15l-1.6 9.5H7.3z"/><path d="M6 6 5 3H2.6"/>
+          <circle cx="9" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/>
+        </svg>
+        <span class="label">Корзина</span>
+        <span class="cart-count" id="cartCount" data-empty="true" aria-live="polite">0</span>
+      </button>
+      <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#lots">Лоты</a>
+    <a href="#process">Обжарка</a>
+    <a href="#origin">Происхождение</a>
+    <a href="#place">Попробовать</a>
+    <a href="#subscribe">Подписка</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ======================= ПЕРВЫЙ ЭКРАН ======================= -->
+  <section class="hero">
+    <div class="hero__content">
+      <h1>Обжарка, которую можно <em>проверить</em></h1>
+      <p class="hero__lead">Микролоты из Эфиопии, Кении и Колумбии. Обжариваем по 12 кг, публикуем профиль каждой партии и ставим на пачку дату обжарки - чтобы вы знали, что пьёте.</p>
+      <div class="hero__actions">
+        <a class="btn btn-primary" href="#lots">Выбрать лот</a>
+        <a class="btn btn-ghost" href="#process">Как мы обжигаем</a>
+      </div>
+      <dl class="hero__facts">
+        <div><dt>84,5</dt><dd>средний балл SCA</dd></div>
+        <div><dt>12 кг</dt><dd>размер партии</dd></div>
+        <div><dt>1-4 дня</dt><dd>доставка по России</dd></div>
+      </dl>
+    </div>
+
+    <div class="hero__media">
+      <img src="assets/img/hero.webp" srcset="assets/img/hero-sm.webp 960w, assets/img/hero.webp 1920w"
+           sizes="(max-width: 900px) 100vw, 50vw" width="1920" height="1080" fetchpriority="high"
+           alt="Обжарочный барабан и охлаждающий лоток со свежеобжаренными зёрнами в утреннем свете">
+
+      <div class="hero__card">
+        <span class="mono">Лот № 07 · Кения Ньери AA</span>
+        <strong>Профиль обжарки</strong>
+        <svg class="profile-line" viewBox="0 0 300 120" aria-hidden="true" fill="none">
+          <path class="line" d="M6 18 C 16 62, 30 96, 56 102 C 96 110, 140 74, 188 54 C 226 38, 262 30, 294 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="56" cy="102" r="3" fill="currentColor"/>
+          <circle cx="240" cy="32" r="3" fill="currentColor"/>
+        </svg>
+        <div class="hero__card__meta"><span>11:40 · партия 26.11</span><span>first crack 9:15</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ЛОТЫ ======================= -->
+  <section class="section" id="lots">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head__text">
+          <h2>Лоты этой недели</h2>
+          <p>Шесть позиций: четыре лота, сет для знакомства и ручная кофемолка. Обновляем каталог по понедельникам, дату обжарки пишем на пачке.</p>
+        </div>
+        <p class="section-head__note">обновлено 01.12</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <label class="search">
+          <span class="visually-hidden">Поиск по каталогу</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+          <input type="search" id="searchInput" placeholder="Эфиопия, жасмин, эспрессо…" autocomplete="off">
+          <button class="search__clear" id="searchClear" type="button" hidden aria-label="Очистить поиск">✕</button>
+        </label>
+
+        <div class="chips" id="filters" role="group" aria-label="Категории">
+          <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button class="chip" type="button" data-filter="filter" aria-pressed="false">Фильтр</button>
+          <button class="chip" type="button" data-filter="espresso" aria-pressed="false">Эспрессо</button>
+          <button class="chip" type="button" data-filter="alternative" aria-pressed="false">Альтернатива</button>
+          <button class="chip" type="button" data-filter="equipment" aria-pressed="false">Оборудование</button>
+        </div>
+
+        <label class="sort">
+          <span class="visually-hidden">Сортировка</span>
+          <select id="sortSelect">
+            <option value="default">По порядку</option>
+            <option value="price-asc">Сначала дешевле</option>
+            <option value="price-desc">Сначала дороже</option>
+            <option value="name">По названию</option>
+          </select>
+        </label>
+      </div>
+
+      <p class="results-meta" id="resultsMeta" aria-live="polite">Показано <strong>6</strong> позиций</p>
+
+      <div class="grid" id="grid">
+
+        <article class="card reveal" data-id="guji" data-category="filter" data-price="1490" data-name="Эфиопия Гуджи">
+          <div class="card__media">
+            <img src="assets/img/cup.webp" width="900" height="1200" loading="lazy" decoding="async"
+                 alt="Стакан фильтр-кофе на светлой скатерти рядом с растением">
+            <span class="badge">SCA 87</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__name">Эфиопия Гуджи</h3>
+            <p class="card__origin">Натуральная обработка · 1 900 м · сбор 2026</p>
+            <p class="card__notes">Жасмин, персик, чёрный чай</p>
+            <div class="card__foot">
+              <span class="price">1 490 ₽ <span class="visually-hidden">за 250 г</span></span>
+              <button class="add-btn" type="button" data-add="guji" aria-label="Добавить Эфиопия Гуджи в корзину">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-id="nyeri" data-category="filter" data-price="1690" data-name="Кения Ньери AA">
+          <div class="card__media">
+            <img src="assets/img/pour.webp" width="900" height="1200" loading="lazy" decoding="async"
+                 alt="Воронка для пуровера и струя воды из чайника с тонким носиком">
+            <span class="badge">SCA 88</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__name">Кения Ньери AA</h3>
+            <p class="card__origin">Мытая обработка · 1 750 м · сбор 2026</p>
+            <p class="card__notes">Чёрная смородина, грейпфрут, тростниковый сахар</p>
+            <div class="card__foot">
+              <span class="price">1 690 ₽ <span class="visually-hidden">за 250 г</span></span>
+              <button class="add-btn" type="button" data-add="nyeri" aria-label="Добавить Кения Ньери AA в корзину">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-id="huila" data-category="espresso" data-price="1390" data-name="Колумбия Уила">
+          <div class="card__media">
+            <img src="assets/img/espresso.webp" width="900" height="1200" loading="lazy" decoding="async"
+                 alt="Эспрессо в белой чашке с плотной ореховой пенкой на бетонном столе">
+            <span class="badge">SCA 85,5</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__name">Колумбия Уила</h3>
+            <p class="card__origin">Мытая обработка · 1 850 м · сбор 2026</p>
+            <p class="card__notes">Молочный шоколад, слива, карамель</p>
+            <div class="card__foot">
+              <span class="price">1 390 ₽ <span class="visually-hidden">за 250 г</span></span>
+              <button class="add-btn" type="button" data-add="huila" aria-label="Добавить Колумбия Уила в корзину">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-id="serrado" data-category="espresso" data-price="1190" data-name="Бразилия Серрадо">
+          <div class="card__media">
+            <img src="assets/img/beans.webp" width="1000" height="1000" loading="lazy" decoding="async"
+                 alt="Крупный план обжаренных кофейных зёрен на тёмном дереве">
+            <span class="badge">SCA 84</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__name">Бразилия Серрадо</h3>
+            <p class="card__origin">Натуральная обработка · 1 100 м · сбор 2026</p>
+            <p class="card__notes">Фундук, какао, мёд</p>
+            <div class="card__foot">
+              <span class="price">1 190 ₽ <span class="visually-hidden">за 250 г</span></span>
+              <button class="add-btn" type="button" data-add="serrado" aria-label="Добавить Бразилия Серрадо в корзину">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-id="set" data-category="alternative" data-price="1990" data-name="Сет Три страны">
+          <div class="card__media">
+            <img src="assets/img/bags-portrait.webp" width="900" height="1200" loading="lazy" decoding="async"
+                 alt="Три крафтовых пакета без этикеток на деревянной полке">
+            <span class="badge">3 × 100 г</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__name">Сет «Три страны»</h3>
+            <p class="card__origin">Эфиопия, Кения, Колумбия · по 100 г</p>
+            <p class="card__notes">Для знакомства: три обработки в одном наборе</p>
+            <div class="card__foot">
+              <span class="price">1 990 ₽ <span class="visually-hidden">за набор</span></span>
+              <button class="add-btn" type="button" data-add="set" aria-label="Добавить Сет Три страны в корзину">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-id="grinder" data-category="equipment" data-price="8900" data-name="Кофемолка Terra">
+          <div class="card__media">
+            <img src="assets/img/grinder.webp" width="900" height="900" loading="lazy" decoding="async"
+                 alt="Ручная кофемолка в тёмно-зелёном корпусе с деревянной ручкой на сосновом столе">
+            <span class="badge">сталь · бук</span>
+          </div>
+          <div class="card__body">
+            <h3 class="card__name">Кофемолка Terra</h3>
+            <p class="card__origin">Ручная · конические жернова · 40 г</p>
+            <p class="card__notes">Регулировка помола под воронку и эспрессо</p>
+            <div class="card__foot">
+              <span class="price">8 900 ₽ <span class="visually-hidden">за штуку</span></span>
+              <button class="add-btn" type="button" data-add="grinder" aria-label="Добавить Кофемолка Terra в корзину">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <h3>Ничего не нашлось</h3>
+        <p>Попробуйте другой запрос или сбросьте фильтры.</p>
+        <button class="btn btn-ghost" type="button" id="resetAll">Сбросить всё</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ОБЖАРКА ======================= -->
+  <section class="section process" id="process">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head__text">
+          <h2>Решение принимает обжарщик, данные помогают</h2>
+          <p>Профиль обжарки - это кривая температуры во времени. Мы строим её под каждый лот и каждый способ заваривания, а не печатаем один профиль на всю линейку.</p>
+        </div>
+      </div>
+
+      <div class="process__grid">
+        <div>
+          <div class="profile">
+            <div class="profile__head"><span>Профиль № 07 · Кения Ньери AA</span><span>12 кг</span></div>
+            <svg viewBox="0 0 560 300" role="img" aria-label="График обжарки: температура растёт с 92 до 205 градусов за 11 минут 40 секунд, поворотная точка на второй минуте, первый крек на девятой">
+              <g class="grid-line">
+                <line x1="40" y1="250" x2="530" y2="250"/>
+                <line x1="40" y1="20" x2="40" y2="250"/>
+                <line x1="40" y1="78" x2="530" y2="78" stroke-dasharray="2 5"/>
+                <line x1="40" y1="136" x2="530" y2="136" stroke-dasharray="2 5"/>
+                <line x1="40" y1="194" x2="530" y2="194" stroke-dasharray="2 5"/>
+                <line x1="162" y1="20" x2="162" y2="250" stroke-dasharray="2 5"/>
+                <line x1="284" y1="20" x2="284" y2="250" stroke-dasharray="2 5"/>
+                <line x1="406" y1="20" x2="406" y2="250" stroke-dasharray="2 5"/>
+              </g>
+              <g>
+                <text class="axis-label" x="34" y="24" text-anchor="end">220</text>
+                <text class="axis-label" x="34" y="82" text-anchor="end">160</text>
+                <text class="axis-label" x="34" y="140" text-anchor="end">120</text>
+                <text class="axis-label" x="34" y="198" text-anchor="end">90</text>
+                <text class="axis-label" x="40" y="266" text-anchor="middle">0</text>
+                <text class="axis-label" x="162" y="266" text-anchor="middle">3</text>
+                <text class="axis-label" x="284" y="266" text-anchor="middle">6</text>
+                <text class="axis-label" x="406" y="266" text-anchor="middle">9</text>
+                <text class="axis-label" x="530" y="266" text-anchor="end">12 мин</text>
+              </g>
+              <path class="curve" d="M46 62 C 62 128, 84 192, 122 204 C 182 220, 250 158, 320 118 C 390 80, 450 62, 520 46" fill="none" stroke-width="2" stroke-linecap="round"/>
+              <line class="marker-line" x1="122" y1="204" x2="122" y2="250"/>
+              <circle class="marker" cx="122" cy="204" r="3.5"/>
+              <line class="marker-line" x1="430" y1="70" x2="430" y2="250"/>
+              <circle class="marker" cx="430" cy="70" r="3.5"/>
+            </svg>
+            <div class="profile__legend">
+              <span>загрузка 200 °C</span>
+              <span>поворот 92 °C</span>
+              <span>first crack 9:15</span>
+              <span>сброс 11:40</span>
+            </div>
+          </div>
+
+          <ol class="steps">
+            <li>
+              <div class="step__body">
+                <h3>Отбор</h3>
+                <p>Каппинг вслепую, только лоты от 84 баллов по SCA. Слабый лот не спасает даже идеальная обжарка.</p>
+              </div>
+            </li>
+            <li>
+              <div class="step__body">
+                <h3>Профиль</h3>
+                <p>Под фильтр и эспрессо строим разные кривые. Каждую партию записываем и публикуем - важно видеть не только результат, но и путь.</p>
+              </div>
+            </li>
+            <li>
+              <div class="step__body">
+                <h3>Обжарка</h3>
+                <p>12 кг за загрузку. First crack слушаем, а не вычисляем по таймеру. Между партиями барабан остывает полностью.</p>
+              </div>
+            </li>
+            <li>
+              <div class="step__body">
+                <h3>Отправка</h3>
+                <p>В первые сутки после обжарки. Дата на пачке - не украшение, а обещание: кофе приезжает молодым.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="process__media reveal">
+          <img src="assets/img/hands.webp" srcset="assets/img/hands.webp 900w, assets/img/hands-2x.webp 1400w"
+               sizes="(max-width: 900px) 100vw, 45vw" width="900" height="1200" loading="lazy" decoding="async"
+               alt="Обжарщик в льняном фартуке пересыпает зёрна совком над охлаждающим лотком">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ПРОИСХОЖДЕНИЕ ======================= -->
+  <section class="section" id="origin">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head__text">
+          <h2>Три страны, с которыми работаем напрямую</h2>
+          <p>Платим фермерам выше биржи и знаем, кто собрал урожай. Поэтому вкус лота не меняется от партии к партии.</p>
+        </div>
+        <p class="section-head__note">прямые контракты</p>
+      </div>
+
+      <div class="origin__grid">
+        <div class="origin__media reveal">
+          <img src="assets/img/farm.webp" srcset="assets/img/farm-sm.webp 900w, assets/img/farm.webp 1600w"
+               sizes="(max-width: 900px) 100vw, 50vw" width="1600" height="900" loading="lazy" decoding="async"
+               alt="Ветка кофейного дерева со спелыми красными ягодами в утреннем тумане">
+        </div>
+
+        <div>
+          <div class="origin__list">
+            <div class="origin-row reveal">
+              <span class="origin-row__num">01</span>
+              <div>
+                <div class="origin-row__name">Эфиопия · Гуджи</div>
+                <div class="origin-row__meta">Натуральная обработка, сушка на африканских кроватях</div>
+              </div>
+              <span class="origin-row__alt">1 900 м</span>
+            </div>
+            <div class="origin-row reveal">
+              <span class="origin-row__num">02</span>
+              <div>
+                <div class="origin-row__name">Кения · Ньери</div>
+                <div class="origin-row__meta">Мытая обработка, сорт AA, медовая ферментация</div>
+              </div>
+              <span class="origin-row__alt">1 750 м</span>
+            </div>
+            <div class="origin-row reveal">
+              <span class="origin-row__num">03</span>
+              <div>
+                <div class="origin-row__name">Колумбия · Уила</div>
+                <div class="origin-row__meta">Мытая обработка, сбор с трёх небольших хозяйств</div>
+              </div>
+              <span class="origin-row__alt">1 850 м</span>
+            </div>
+          </div>
+          <p class="origin__note">Раз в год едем на фермы: смотрим сбор, сушку и условия хранения. Договор заключаем на сезон, а не на одну поставку.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ПОПРОБОВАТЬ ======================= -->
+  <section class="section section--paper2" id="place">
+    <div class="container">
+      <div class="place__grid">
+        <div class="place__media reveal">
+          <img src="assets/img/interior.webp" width="1600" height="900" loading="lazy" decoding="async"
+               alt="Небольшая обжарочная-кофейня: деревянная стойка, полки с чашками, большое окно">
+        </div>
+        <div>
+          <h2>Где попробовать</h2>
+          <p class="lead" style="margin-top: var(--space-4)">Кофе приезжает с датой обжарки не старше десяти дней. Дегустации проводим по субботам, без записи и за деньги не берём ничего.</p>
+          <dl class="place__facts">
+            <div><dt>Доставка</dt><dd>По Москве - в день заказа, по России - 1-4 дня курьерской службой.</dd></div>
+            <div><dt>Бесплатно</dt><dd>От 2 500 ₽ в одном заказе. Ниже - 350 ₽ по Москве.</dd></div>
+            <div><dt>Возврат</dt><dd>Если кофе не подошёл, в течение 14 дней примем или обменяем.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ОТЗЫВЫ ======================= -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head__text">
+          <h2>Что говорят те, кто уже берёт</h2>
+        </div>
+      </div>
+      <div class="reviews__grid">
+        <figure class="review reveal">
+          <blockquote>Первый раз вижу, чтобы на пачке стояла дата обжарки, а на сайте - профиль. Кения в воронке - лучшая чашка за год.</blockquote>
+          <figcaption><strong>Марина</strong> · Москва</figcaption>
+        </figure>
+        <figure class="review reveal">
+          <blockquote>Беру эспрессо-лоты на небольшую кофейню. Стабильность от партии к партии важнее цены, здесь она есть.</blockquote>
+          <figcaption><strong>Артём</strong> · бариста, Санкт-Петербург</figcaption>
+        </figure>
+        <figure class="review reveal">
+          <blockquote>Подписка приходит ровно раз в две недели и всегда свежая. Два месяца не покупаю кофе нигде больше.</blockquote>
+          <figcaption><strong>Ольга</strong> · Казань</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= ПОДПИСКА ======================= -->
+  <section class="section subscribe" id="subscribe">
+    <div class="container subscribe__grid">
+      <div>
+        <h2>Подписка на новые лоты</h2>
+        <p>Раз в две недели присылаем один микролот со скидкой 15%. Без серии писем и «горящих предложений», отписка - одно нажатие.</p>
+        <p class="subscribe__note">Демо-режим: форма ничего не отправляет и не сохраняет.</p>
+      </div>
+
+      <form class="subscribe__form" id="subscribeForm" novalidate>
+        <h3>Письмо о следующем лоте</h3>
+        <div class="field">
+          <label for="subEmail">Электронная почта</label>
+          <input id="subEmail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="name@example.ru" required>
+          <small class="err" id="subEmailErr"></small>
+        </div>
+
+        <label class="check">
+          <input type="checkbox" id="subConsent" name="consent" required>
+          <span>Согласен на обработку персональных данных по <a href="consent.html">согласию</a> и <a href="privacy.html">политике</a>.</span>
+        </label>
+        <label class="check">
+          <input type="checkbox" id="subMarketing" name="marketing">
+          <span>Хочу получать письма о новых лотах и акциях. Отписаться можно в один клик.</span>
+        </label>
+
+        <button class="btn btn-primary btn-block" type="submit">Подписаться</button>
+        <p class="form-status" id="subStatus" role="status"></p>
+        <p class="form-note">Шаблон для проверки юристом. Оператор: ООО «Терра Роаст».</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="logo" href="./" aria-label="TERRA ROAST, на главную">
+          <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4">
+            <ellipse cx="12" cy="12" rx="8.5" ry="5.6" transform="rotate(-32 12 12)"/>
+            <path d="M7.2 16.2c2.6-1.4 6.6-5.2 8.4-8.8" stroke-linecap="round"/>
+          </svg>
+          <span class="logo__text">TERRA <span>ROAST</span></span>
+        </a>
+        <p>Обжарочная спешелти-кофе. Небольшие партии, прямые контракты с фермами, честные даты обжарки.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Каталог</h4>
+        <a href="#lots">Лоты недели</a>
+        <a href="#lots">Оборудование</a>
+        <a href="#subscribe">Подписка</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Помощь</h4>
+        <a href="#place">Доставка и оплата</a>
+        <a href="#place">Возврат</a>
+        <a href="tel:+7900000000">+7900000000</a>
+        <a href="mailto:example@example.ru">example@example.ru</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Документы</h4>
+        <a href="privacy.html">Политика обработки данных</a>
+        <a href="consent.html">Согласие на обработку</a>
+        <a href="mailto:example@example.ru">Отозвать согласие</a>
+      </div>
+    </div>
+
+    <div class="footer__requisites">
+      <span>ООО «Терра Роаст» · ИНН 0000000000 · ОГРН 0000000000000 · Москва</span>
+      <span>Оператор персональных данных. Отзыв согласия: example@example.ru</span>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> TERRA ROAST</span>
+      <span>Демо-проект · данные и цены вымышлены</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ======================= КОРЗИНА ======================= -->
+<div class="overlay" id="overlay" hidden></div>
+
+<aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+  <div class="drawer__head">
+    <h2 id="cartTitle">Корзина</h2>
+    <button class="icon-btn" id="cartClose" type="button" aria-label="Закрыть корзину">
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 4l10 10M14 4 4 14"/></svg>
+    </button>
+  </div>
+
+  <div class="drawer__body">
+    <div class="cart-empty" id="cartEmpty">
+      <p>Пока пусто. Добавьте пачку чего-нибудь свежего.</p>
+      <button class="btn btn-ghost" id="cartGoShop" type="button">Перейти к лотам</button>
+    </div>
+
+    <ul class="cart-items" id="cartItems" aria-label="Товары в корзине"></ul>
+
+    <form class="checkout" id="checkoutForm" novalidate hidden>
+      <div class="checkout__head">
+        <h3>Данные доставки</h3>
+        <button class="link-btn" id="checkoutBack" type="button">← Назад</button>
+      </div>
+
+      <div class="field">
+        <label for="ckName">Имя</label>
+        <input id="ckName" name="name" autocomplete="name" placeholder="Анна" required>
+        <small class="err" data-err="name"></small>
+      </div>
+
+      <div class="field">
+        <label for="ckPhone">Телефон</label>
+        <input id="ckPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 000-00-00" required>
+        <small class="err" data-err="phone"></small>
+      </div>
+
+      <div class="field">
+        <label for="ckEmail">Почта</label>
+        <input id="ckEmail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="name@example.ru" required>
+        <small class="err" data-err="email"></small>
+      </div>
+
+      <div class="field">
+        <label for="ckAddress">Город и адрес</label>
+        <input id="ckAddress" name="address" autocomplete="street-address" placeholder="Москва, ул. Примерная, 1" required>
+        <small class="err" data-err="address"></small>
+      </div>
+
+      <label class="check">
+        <input type="checkbox" id="ckConsent" name="consent" required>
+        <span>Согласен на обработку персональных данных по <a href="consent.html">согласию</a> и <a href="privacy.html">политике</a>.</span>
+      </label>
+      <small class="err" data-err="consent"></small>
+
+      <button class="btn btn-primary btn-block" type="submit" id="placeOrder">Подтвердить заказ</button>
+      <p class="form-note">Демо-режим: данные не отправляются и никуда не сохраняются.</p>
+    </form>
+
+    <div class="success" id="orderSuccess" hidden>
+      <div class="success__ring" aria-hidden="true">✓</div>
+      <h3>Заказ собран</h3>
+      <span class="order-number" id="orderNumber">TR-0000</span>
+      <p>Это демонстрация: заказ никуда не ушёл, письмо не отправится. В настоящем проекте здесь было бы подтверждение на почту.</p>
+      <button class="btn btn-ghost" id="successDone" type="button">Закрыть</button>
+    </div>
+  </div>
+
+  <div class="drawer__foot" id="cartFoot" hidden>
+    <div class="summary-row"><span>Товары</span><span id="sumItems">0 ₽</span></div>
+    <div class="summary-row"><span>Доставка</span><span id="sumShipping">-</span></div>
+    <div class="summary-row total"><span>Итого</span><span id="sumTotal">0 ₽</span></div>
+    <button class="btn btn-primary btn-block" id="checkoutBtn" type="button" style="margin-top: var(--space-4)">Оформить заказ</button>
+  </div>
+</aside>
+
+<!-- ======================= УВЕДОМЛЕНИЕ ======================= -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ======================= COOKIE ======================= -->
+<div class="cookie" id="cookie" role="region" aria-label="Использование cookie" hidden>
+  <p>Мы используем только необходимые cookie: они держат корзину и запоминают этот выбор. Аналитику и рекламные счётчики не подключаем. Подробнее - в <a href="privacy.html">политике</a>.</p>
+  <div class="cookie__actions">
+    <button class="btn btn-ghost" type="button" id="cookieNecessary">Только необходимые</button>
+    <button class="btn btn-primary" type="button" id="cookieAll">Принять все</button>
+  </div>
+</div>
+
+<noscript>
+  <div class="container" style="padding-block: var(--space-8)">
+    <p>Для корзины и поиска нужен JavaScript. Каталог и тексты открываются и без него, а заказать можно письмом на example@example.ru.</p>
+  </div>
+</noscript>
+
+</body>
+</html>
+
+
+
